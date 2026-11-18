@@ -1,0 +1,15 @@
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\bin\Debug\net10.0\program003-vykresleni-obdelniku.exe
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\bin\Debug\net10.0\program003-vykresleni-obdelniku.deps.json
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\bin\Debug\net10.0\program003-vykresleni-obdelniku.runtimeconfig.json
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\bin\Debug\net10.0\program003-vykresleni-obdelniku.dll
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\bin\Debug\net10.0\program003-vykresleni-obdelniku.pdb
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.AssemblyInfo.cs
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.sourcelink.json
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.dll
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\refint\program003-vykresleni-obdelniku.dll
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.pdb
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\program003-vykresleni-obdelniku.genruntimeconfig.cache
+C:\Users\PC\Documents\programovani\github-kb-is-2026-sk3\IS-Programy\program003-vykresleni-obdelniku\obj\Debug\net10.0\ref\program003-vykresleni-obdelniku.dll
