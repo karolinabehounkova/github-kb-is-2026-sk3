@@ -7,7 +7,7 @@ while(again.ToLower() == "a")
     Console.WriteLine("***************************************");
     Console.WriteLine("******* Vykreslení obdélniku **********");
     Console.WriteLine("***************************************");
-    Console.WriteLine("************ Tomáš Žižka **************");
+    Console.WriteLine("************ Běhounková Karolína **************");
     Console.WriteLine("***************************************");
     Console.WriteLine("***************************************");
     Console.WriteLine();
