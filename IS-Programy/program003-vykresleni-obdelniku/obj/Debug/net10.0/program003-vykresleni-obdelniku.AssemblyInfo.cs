@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program003-vykresleni-obdelniku")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+243fff5224a7110c21fe5864ef76cf1921940f0c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07b132e472eb9430912c3cfdbe631f22d35a70ec")]
 [assembly: System.Reflection.AssemblyProductAttribute("program003-vykresleni-obdelniku")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program003-vykresleni-obdelniku")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
